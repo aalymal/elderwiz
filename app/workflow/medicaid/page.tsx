@@ -410,8 +410,8 @@ export default function MedicaidWorkflowPage() {
                                   <div>
                                     <p>For regular Medicaid in {getStateName(state)}, the monthly income limit is:</p>
                                     <ul>
-                                      <li>Individual: $1,677 per month (138% FPL, 2023)</li>
-                                      <li>Married couple: $2,268 per month (138% FPL, 2023)</li>
+                                      <li>Individual: $1,835 per month (138% FPL, 2026)</li>
+                                      <li>Married couple: $2,489 per month (138% FPL, 2026)</li>
                                     </ul>
                                     <p className="text-sm text-muted-foreground">
                                       Income limits may be higher for pregnant women, children, and individuals with
@@ -1234,7 +1234,7 @@ export default function MedicaidWorkflowPage() {
                                     <li>
                                       Most of the Medicaid recipient's monthly income goes to the nursing facility
                                     </li>
-                                    <li>A small personal needs allowance (typically $50-$70/month) is retained</li>
+                                    <li>A small personal needs allowance ($60/month in Michigan) is retained</li>
                                     <li>If applicable, an allowance for the community spouse may be permitted</li>
                                     <li>Certain medical expenses not covered by Medicaid may be deducted</li>
                                   </ul>
